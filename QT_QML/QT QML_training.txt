@@ -1,0 +1,12 @@
+Login Reote 
+VM
+
+terminal server(shsrvmterminal.siemens.net) -> remote for given ip  172.16.102.196
+-----------------------
+1.	Need to login terminal(jump)server follow the attached pdf doc.
+2.	Inside terminal server need open Remote Desktop Connection  and login to the below assigned respective Ips. 
+3.	Username:    .\administrator      
+4.	Password:    Bu11!!0n_@$T$_!nf0$ec_$tr0ng
+
+QT_QML_Training_VM4	172.16.102.196	Z004E8PT	Ramananda Yadav	ramananda.yadav@siemens.com
+

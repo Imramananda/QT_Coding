@@ -1,0 +1,15 @@
+﻿// CMakeProject1.cpp : Defines the entry point for the application.
+//
+
+#include "CMakeProject1.h"
+
+using namespace std;
+
+int main()
+{
+	cout << "Hello CMake." << endl;
+	if (0 || 0)
+		cout << "aryan " << endl;
+	cout << "yadav" << endl;
+	return 0;
+}

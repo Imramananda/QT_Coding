@@ -1,0 +1,17 @@
+void MainWindow::on_actionope_triggered()
+{
+    QString fileName = QFileDialog::getOpenFileName(this,"Open file");
+    QFile file(fileName);
+    if(!file.open(QFile::ReadOnly | QFile::Text) )
+    {
+        QMessageBox::warning(this,"..","File not open");
+        return;
+    }
+    QTextStream in(&file);
+    QString text =in.readAll();
+    ui->textEdit->setText(text);
+    file.close();
+
+}
+
+kjfhsdjkdfsafagfkdja
